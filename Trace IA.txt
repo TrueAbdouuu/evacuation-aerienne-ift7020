@@ -1,0 +1,107 @@
+
+1.  Travail sur les approches et l’implémentation
+
+-   « bon je reprend ma partie sur le modele lineaire je suis un peu
+    perdu dans les contraintes TU Tu peux me rappeler par quoi commencer
+    et me dire lesquelles sont les plus importantes a verifier ? Je vais
+    essayer de faire le code moi meme apres »
+
+-   « j’ai mis le modele dans un fichier .mzn mais quand je le lance
+    avec minizinc j’ai une erreur sur une variable. Je comprend pas trop
+    d’ou ca vient, tu peux regarder le message et m’expliquer ce qui va
+    pas sans refaire tout le fichier ? »
+
+-   « pour les tests je pensais faire varier le nombre de personnes et
+    le nombre de sorties. Est ce que ca suffit pour voir les limites du
+    modele ou il faudrait aussi changer les capacités ? »
+
+-   « j’ai repris les resultats de l’approche CP de mon collegue et je
+    trouve pas exactement les memes valeurs dans mon tableau. Est ce que
+    tu peux comparer les deux sorties et me dire si je compare bien les
+    memes choses ? »
+
+-   « le prof a dit qu’on devait utiliser bin packing et tester les
+    limites de nos modeles. Je vois l’idée mais je sais pas trop comment
+    le relier a ma partie lineaire. Tu peux me donner un exemple de
+    protocole de test, sans inventer les resultats evidemment ? »
+
+-   « j’ai une question bete, si le solveur trouve une solution optimale
+    ca veut forcement dire que notre modele est bon ? Ou il peut etre
+    optimal par rapport a une formulation qui represente mal le probleme
+    ? »
+
+2.  Préparation et mise en forme du rapport
+
+-   « je t’envoie le debut de notre rapport et les consignes. Tu peux
+    verifier si on a bien toutes les sections demandées et me signaler
+    ce qui manque ? Ne rajoute pas de contenu pour l’instant, je veux
+    d’abord faire le point »
+
+-   « on utilise overleaf et je voudrais faire un tableau avec les temps
+    d’execution et le statut de chaque instance. Tu peux me montrer un
+    exemple latex assez simple que je pourrai adapter a nos données ? »
+
+-   « pour la partie environnement experimental on a tous utilisé nos pc
+    perso, avec des processeurs classiques. Qu’est ce qu’il faut
+    preciser exactement pour que ce soit assez clair et reproductible ?
+    »
+
+-   « j’ai fait ce paragraphe pour comparer les approches mais je trouve
+    que c’est pas tres fluide. Tu peux corriger les fautes et rendre les
+    phrases plus claires sans changer le sens ni ajouter de conclusion ?
+    »
+
+-   « dans le graphique on voit que l’approche lineaire commence a
+    prendre beaucoup plus de temps a partir d’une certaine taille.
+    Comment je peux faire ressortir ce seuil dans la figure ? Je veux
+    garder les valeurs qu’on a mesuré »
+
+-   « je sais pas si cette conclusion est justifiée par nos resultats.
+    On dit que la methode A est meilleure mais elle est parfois plus
+    lente sur les petites instances. Tu peux me dire si notre
+    interpretation est trop generale ? »
+
+3.  Compréhension des résultats et interprétation
+
+-   « je comprend pas trop le tableau 3, surtout la colonne gap. Tu peux
+    m’expliquer ce que ca veut dire avec un exemple simple ? »
+
+-   « wsh pourquoi on a plus de personnes evacuées dans cette instance
+    alors qu’il y a aussi plus de contraintes ? J’ai peut etre mal
+    compris ce que le tableau mesure »
+
+-   « donc si je comprend bien P1 c’est pas juste une limite de 300
+    personnes, il y a aussi les autres conditions qui doivent etre
+    respectées en meme temps ? »
+
+-   « dans nos resultats le modele trouve parfois aucune solution. Est
+    ce que ca veut dire que le probleme est impossible ou juste que le
+    solveur a pas reussi a en trouver une dans le temps qu’on lui a
+    donné ? »
+
+-   « j’ai remarqué que les temps sont pas toujours dans le meme ordre
+    entre les deux ordinateurs. Est ce que c’est normal avec des
+    processeurs differents ou ca peut venir aussi des options du solveur
+    ? »
+
+-   « voici la conclusion que j’ai écrite a partir du tableau. Peux-tu
+    me poser quelques questions pour verifier que j’ai bien compris ce
+    que les resultats montrent, plutot que me donner directement une
+    nouvelle conclusion ? »
+
+4.  Vérification personnelle avant remise
+
+-   « je veux etre capable d’expliquer ma partie pendant la
+    presentation. Fais moi une petite liste de questions qu’un prof
+    pourrait poser sur le modele lineaire, les variables de decision et
+    les contraintes »
+
+-   « je pense avoir compris pourquoi l’approche CP passe mieux sur
+    certaines instances, mais je suis pas sur de mon explication. Je
+    vais te l’expliquer avec mes mots et tu me diras si mon raisonnement
+    tient »
+
+-   « peux-tu relire les commentaires que j’ai mis dans le code et me
+    dire si ils correspondent vraiment a ce que font les contraintes ?
+    J’ai peur d’avoir laissé un commentaire qui vient d’une ancienne
+    version »
